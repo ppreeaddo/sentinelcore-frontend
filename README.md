@@ -4,9 +4,11 @@ This frontend uses a reactive dashboard that centralizes infrastructure monitori
 
 ## Dashboard Preview
 
-| Dashboard Overview                    | Network Node Distribution           | Active System Alerts                      |
+| Dashboard                    | Network Node Distribution           | Active System Alerts                      |
 | :------------------------------------ | :---------------------------------- | :---------------------------------------- |
 | ![Dashboard](./assets/dashboard2.png) | ![Bar Chart](./assets/barchart.png) | ![System Alert](./assets/systemalert.png) |
+
+*> Note: If the barchart.png screenshot is not displaying properly in the preview table above, please navigate directly to the `assets` folder and click on barchart.png to view it.*
 
 ## Frontend Features
 
